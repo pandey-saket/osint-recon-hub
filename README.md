@@ -107,7 +107,7 @@
 | WhatsMyName | https://whatsmyname.app/ |
 | NAMINT | https://seintpl.github.io/NAMINT/ |
 | 0t.rocks Search | https://search.0t.rocks/ |
-| UserSearch | https://usersearch.org/ |
+| UserSearch | https://usersearch.com/ |
 
 ---
 
